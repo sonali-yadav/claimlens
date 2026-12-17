@@ -221,4 +221,4 @@ print(np.minimum(amount, 50_000))      # element-wise cap
 
 # Randomness
 rng = np.random.default_rng(42) # generator object: seeded, local, testable
-print(rng)
+rng.integers(0, 10, size=5)
