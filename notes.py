@@ -208,7 +208,7 @@ v = x - x.mean(axis=1, keepdims=True) # (3,2) - (3,1) → per-row centring
 # aggregation and axis
 x.sum()            # everything
 x.sum(axis=0)      # collapse rows → one value per column
-x.mean(), x.std(), np.percentile(x, 95), x.argmax()
+# x.mean(), x.std(), np.percentile(x, 95), x.argmax()
 # To remember axis: axis=0 means "go down the rows", so that dimension disappears.
 
 # vectorized if/else and caps
