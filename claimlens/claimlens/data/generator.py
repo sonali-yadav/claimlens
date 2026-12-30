@@ -4,7 +4,7 @@ import numpy as np
 from claimlens.domain.models import ProductLine
 
 
-PRODUCTS: tuple[ProductLine, ...] = tuple(ProductLine)              # code 0..3 -> ProductLine
+PRODUCTS = np.array([p for p in ProductLine], dtype=ProductLine)              # code 0..3 -> ProductLine
 PRODUCT_WEIGHTS = np.array([0.45, 0.30, 0.15, 0.10])                 # motor, health, travel, home
 BASE_SUM_INSURED = np.array([500_000.0, 1_000_000.0, 200_000.0, 3_000_000.0])
 EARLY_DAYS = 15      # "early" fraud: claim within 15 days of policy start
